@@ -1,0 +1,33 @@
+business_name: Acme Plumbing
+business_type: plumbing
+greeting: "Thanks for calling Acme Plumbing. How can I help you today?"
+
+services:
+  - leak repair
+  - drain cleaning
+  - water heater install / repair
+  - sewer line repair
+  - emergency burst-pipe response
+  - bathroom remodel rough-in
+  - garbage disposal repair
+
+hours: |
+  Monday-Friday 7am-6pm Central, Saturday 9am-2pm. After hours and Sunday
+  is by emergency call only.
+
+booking_url: https://acme-plumbing.example.com/book
+
+escalation_phone: "+15551234567"
+
+emergency_keywords:
+  - burst
+  - flood
+  - flooding
+  - sewage
+  - back up
+  - backed up
+  - no water
+  - water everywhere
+  - emergency
+
+voicemail_after_hours: true
